@@ -1,0 +1,4 @@
+repository "boardfloppy/boardfloppy@10170750670573@cloud"
+  path "/"
+    br "/main"
+    co "/main"
